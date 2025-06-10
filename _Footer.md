@@ -1,0 +1,1 @@
+**© ARChimED Project – Université d'Artois – 2025**
