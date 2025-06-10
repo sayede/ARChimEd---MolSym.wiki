@@ -10,13 +10,13 @@
 
 ## 📦 Installation
 
-** Option 1: Meta Quest App Lab (when available)
+**Option 1: Meta Quest App Lab (when available)**
 
 1. Visit the Meta Quest Store or search "ARChimEd - MolSym"
 
 2. Click Get to install directly to your headset
 
-** Option 2: Manual via SideQuest
+**Option 2: Manual via SideQuest
 
 1. Download the latest APK from the [Releases](https://github.com/username/ARCHIMED-MolSym/releases)
 
@@ -29,8 +29,6 @@
 5. Launch the app from Unknown Sources in your headset
 
 ## Main menu
-
-## Voice commands
 
 ## 🖐️ Gesture support
 
@@ -64,3 +62,4 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 
     Useful for grabbing larger molecular structures or complex manipulations.
 
+## Voice commands
