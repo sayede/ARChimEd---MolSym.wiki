@@ -1,8 +1,8 @@
-## Main menu: access modules, settings, and help
+## Main menu
 
-## Voice commands: interact using voice for a hands-free experience
+## Voice commands
 
-## 🖐️ Gesture support: manipulate molecules with hand tracking
+## 🖐️ Gesture support
 
 This section explains the main hand gestures supported in ARChimEd - MolSym using Meta Quest’s hand tracking, allowing intuitive molecule manipulation.
 
