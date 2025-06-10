@@ -28,7 +28,7 @@
 
 5. Launch the app from Unknown Sources in your headset
 
-## Main menu
+## ☰ Main menu
 
 ## 🖐️ Gesture support
 
