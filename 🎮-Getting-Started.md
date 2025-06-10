@@ -34,35 +34,25 @@
 
 This section explains the main hand gestures supported in ARChimEd - MolSym using Meta Quest’s hand tracking, allowing intuitive molecule manipulation.
 
-**1. Pinch Gesture (Thumb + Index Finger)**
+**1. Pinch Gesture**
 
-    Pinching your thumb and index finger acts as a virtual "click" or "grab".
+Pinching your thumb and index finger acts as a virtual "click" or "grab".
 
-    Use this gesture to select or grab molecules.
+Use this gesture to activate a button
 
 ![Img1](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img1.gif)
 
 
-**2. Pinch + Drag (Grab and Move)
+**2. Pinch and Drag**
 
-    Hold the pinch gesture while moving your hand or fingers to drag or rotate molecules.
-
-    The app updates the molecule’s position and orientation in real time based on your hand movement.
+Hold the pinch gesture while moving your hand or fingers to drag or rotate an object.
 
 ![Img2](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img2.gif)
 
-**3. Pointing Gesture (Index Finger Extended)
+**3. Whole Hand Grab**
 
-    Extend your index finger while other fingers curl.
+Closing all fingers around an object simulates a full hand grab. Useful for grabbing a molecule.
 
-    Use this to point at UI elements or distant objects.
-
-    A visual “hand ray” helps target and select objects accurately.
-
-**4. Whole Hand Grab (All Fingers Closed)
-
-    Closing all fingers around an object simulates a full hand grab.
-
-    Useful for grabbing larger molecular structures or complex manipulations.
+![Img3](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3.gif)
 
 ## 🗣️ Voice commands
