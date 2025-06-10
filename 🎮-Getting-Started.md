@@ -62,4 +62,4 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 
     Useful for grabbing larger molecular structures or complex manipulations.
 
-## Voice commands
+## 🗣️ Voice commands
