@@ -43,7 +43,7 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 ![Img1](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img1.gif)
 
 
-** 2. Pinch + Drag (Grab and Move)
+**2. Pinch + Drag (Grab and Move)
 
     Hold the pinch gesture while moving your hand or fingers to drag or rotate molecules.
 
@@ -51,7 +51,7 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 
 ![Img2](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img2.gif)
 
-** 3. Pointing Gesture (Index Finger Extended)
+**3. Pointing Gesture (Index Finger Extended)
 
     Extend your index finger while other fingers curl.
 
@@ -59,7 +59,7 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 
     A visual “hand ray” helps target and select objects accurately.
 
-** 4. Whole Hand Grab (All Fingers Closed)
+**4. Whole Hand Grab (All Fingers Closed)
 
     Closing all fingers around an object simulates a full hand grab.
 
