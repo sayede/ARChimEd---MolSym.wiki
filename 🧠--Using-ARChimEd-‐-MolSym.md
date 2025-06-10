@@ -1,35 +1,35 @@
-🧭 Interface Overview
+## 🧭 Interface Overview
 
-Main menu: access modules, settings, and help
+* Main menu: access modules, settings, and help
 
-Voice commands: interact using voice for a hands-free experience
+* Voice commands: interact using voice for a hands-free experience
 
-Gesture support: manipulate molecules with hand tracking
+* Gesture support: manipulate molecules with hand tracking
 
-📘 Learning Module
+## 📘 Learning Module
 
-Guided course explaining the basics of molecular symmetry
+* Guided course explaining the basics of molecular symmetry
 
-Visual demos for rotations, reflections, inversion, improper axes
+* Visual demos for rotations, reflections, inversion, improper axes
 
-Audio feedback and narration from AI avatar
+* Audio feedback and narration from AI avatar
 
-🧪 Training Module
+## 🧪 Training Module
 
-Choose from 100+ molecular structures across point groups
+* Choose from 100+ molecular structures across point groups
 
-Practice identifying symmetry elements manually
+* Practice identifying symmetry elements manually
 
-Interactive symmetry operations: drag, rotate, mirror in real-time
+* Interactive symmetry operations: drag, rotate, mirror in real-time
 
-In-app hints and guidance
+* In-app hints and guidance
 
-🧠 Testing Module
+## 🧠 Testing Module
 
-Timed challenges to assess knowledge
+* Timed challenges to assess knowledge
 
-Randomized molecular structures
+* Randomized molecular structures
 
-Identify symmetry elements and deduce point group
+* Identify symmetry elements and deduce point group
 
-Scoring and achievements system to motivate users
+* Scoring and achievements system to motivate users
