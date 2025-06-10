@@ -49,6 +49,8 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 
     The app updates the molecule’s position and orientation in real time based on your hand movement.
 
+![Img2](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img2.gif)
+
 ** 3. Pointing Gesture (Index Finger Extended)
 
     Extend your index finger while other fingers curl.
