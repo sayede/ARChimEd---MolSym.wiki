@@ -4,16 +4,16 @@ ARChimEd - MolSym (Augmented Reality for Chimie and Education – Molecular Symm
 
 🔗 Quick links:
 
-Getting Started
+* Getting Started
 
-Using ARChimEd
+* Using ARChimEd
 
-Scientific Concepts
+* Scientific Concepts
 
-Development
+* Development
 
-Contributing
+* Contributing
 
-Pedagogical Resources
+* Pedagogical Resources
 
-License & Acknowledgements
+* License & Acknowledgements
