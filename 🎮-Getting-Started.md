@@ -16,7 +16,7 @@
 
 2. Click Get to install directly to your headset
 
-**Option 2: Manual via SideQuest
+**Option 2: Manual via SideQuest**
 
 1. Download the latest APK from the [Releases](https://github.com/username/ARCHIMED-MolSym/releases)
 
