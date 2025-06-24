@@ -62,4 +62,6 @@ Closing all fingers around an object simulates a full hand grab. Useful for grab
 
 <img src="https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3-1.gif?raw=true" width="491">
 
-## 🗣️ Voice commands
+## 🗣️ AI-powered avatar
+
+To start a conversation with the AI-powered avatar, just click the button and ask !
