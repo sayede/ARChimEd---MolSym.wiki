@@ -53,12 +53,12 @@ Hold the pinch gesture while moving your hand or fingers to drag or rotate an ob
 
 You can also pinch windows between your thumb and index finger to move them, and directly touch UI elements—like keyboard keys—with your fingers to interact.
 
-![Img3](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3.gif)
+![Img3](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3-2.gif)
 
 **4. Whole Hand Grab**
 
 Closing all fingers around an object simulates a full hand grab. Useful for grabbing a molecule.
 
-![Img3](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3.gif)
+![Img3](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3-1.gif)
 
 ## 🗣️ Voice commands
