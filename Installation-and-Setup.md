@@ -28,13 +28,38 @@ Option 2: Manual via SideQuest
 
     Launch the app from Unknown Sources in your headset
 
-## 🤖 AI Avatar (Gaber) – Setup and Rationale
+## 🛠️ How to Activate the AI Avatar
 
-ARChimEd – MolSym integrates an AI-powered virtual avatar to assist users in understanding concepts of molecular symmetry. The avatar, named Gaber in honor of the Persian alchemist <a href="https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan" target="_blank">Jābir ibn Ḥayyān</a>, is designed to behave like a virtual chemistry professor. Gaber can answer your questions in real-time and guide you through the learning modules — but only if you choose to activate him.
+To activate Gaber, you need to add your OpenAI API key to your ARChimEd installation.
 
-<style>
-.clipboard-copy {
-  display: none !important;
-}
-</style>
-    ✳️ Important:  You can use ARChimEd – MolSym fully without activating Gaber. 
+🔑 Step-by-step Instructions:
+
+    Get your OpenAI API Key:
+
+        Go to https://platform.openai.com/account/api-keys.
+
+        Copy your personal API key.
+
+    Prepare the file:
+
+        Open a text editor on your computer.
+
+        Paste your API key inside and save the file as apikey.txt.
+
+    Transfer the file to your headset:
+
+        Connect your Meta Quest to your computer via USB.
+
+        Use [SideQuest](https://sidequestvr.com/) or Android File Transfer (macOS) to navigate to:
+
+        /storage/emulated/0/Android/data/com.VRAI.ARchimed_Public/files/
+
+        Copy apikey.txt into this directory.
+
+    💡 If the folder doesn't exist yet, you may need to run the app once before copying the file.
+
+    Restart the app:
+
+        Once the file is copied, launch ARChimEd – MolSym again.
+
+        Gaber will now be available to assist you.
