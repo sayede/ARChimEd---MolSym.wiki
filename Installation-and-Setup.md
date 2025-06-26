@@ -29,19 +29,19 @@ To activate Gaber, you need to add your OpenAI API key to your ARChimEd installa
 
 🔑 Step-by-step Instructions:
 
-    Get your OpenAI API Key:
+    1. Get your OpenAI API Key:
 
         Visit https://platform.openai.com/account/api-keys.
 
         Copy your personal API key.
 
-    Create the apikey.txt file:
+    2. Create the apikey.txt file:
 
         Open a text editor on your computer.
 
         Paste your API key inside and save the file as apikey.txt.
 
-    Transfer the file to your headset:
+    4. Transfer the file to your headset:
 
         Connect your Meta Quest headset to your computer via USB.
 
@@ -53,7 +53,7 @@ To activate Gaber, you need to add your OpenAI API key to your ARChimEd installa
 
     💡 If the folder doesn’t exist yet, run the app once before copying the file.
 
-    Launch the app:
+    5. Launch the app:
 
         Open ARChimEd – MolSym on your device.
 
