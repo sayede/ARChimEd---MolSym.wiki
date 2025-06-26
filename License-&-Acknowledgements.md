@@ -1,1 +1,1 @@
-License & Acknowledgements
+This project is free for academic and educational uses. 
