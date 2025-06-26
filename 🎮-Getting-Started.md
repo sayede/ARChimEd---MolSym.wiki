@@ -62,4 +62,4 @@ Closing all fingers around an object simulates a full hand grab. Useful for grab
 
 ## 🗣️ AI-powered avatar
 
-To start a conversation with the AI-powered avatar, just click the button and ask !
+Simply click the button and ask to begin your chat with the AI-powered avatar!
