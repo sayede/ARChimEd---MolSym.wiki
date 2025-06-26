@@ -2,6 +2,6 @@ Welcome to the ARChimEd - MolSym Wiki! This space contains everything you need t
 
 ARChimEd - MolSym (Augmented Reality for Chimie and Education – Molecular Symmetry) is a mixed-reality educational application designed for the Meta Quest platform. It allows users to explore symmetry operations and point groups through interactive and gamified modules.
 
-### 🔗 Quick tour:
+###  Quick tour:
 
 [![Quick Tour](https://img.youtube.com/vi/M-FFG_23sKQ/0.jpg)](https://www.youtube.com/watch?v=M-FFG_23sKQ)
