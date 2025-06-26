@@ -1,13 +1,3 @@
-## ✅ Requirements
-
-* Meta Quest S, 2 or 3 headset
-
-* USB-C cable for PC connection (for installation option 2)
-
-* Developer mode enabled on your Meta account (for installation option 2)
-
-* SideQuest installed on your PC/Mac/Linux (for installation option 2)
-
 ## ☰ Main menu
 
 ## 🖐️ Gesture support
