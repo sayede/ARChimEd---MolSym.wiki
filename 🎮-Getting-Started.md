@@ -36,9 +36,7 @@ This section explains the main hand gestures supported in ARChimEd - MolSym usin
 
 **1. Pinch Gesture**
 
-Pinching your thumb and index finger acts as a virtual "click" or "grab".
-
-Use this gesture to activate a button
+Pinching your thumb and index finger acts as a virtual "click" or "grab". Use this gesture to activate a button
 
 ![Img1](https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img1.gif)
 
