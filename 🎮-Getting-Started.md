@@ -49,7 +49,7 @@ Hold the pinch gesture while moving your hand or fingers to drag or rotate an ob
 
 **3. Touch Interaction**
 
-You can also pinch windows between your thumb and index finger to move them, and directly touch UI elements—like keyboard keys—with your fingers to interact.
+Directly touch UI elements—like keyboard keys—with your fingers to interact.
 
 <img src="https://github.com/sayede/ARChimEd---MolSym/blob/main/assets/img3-2.gif?raw=true" width="491">
 
